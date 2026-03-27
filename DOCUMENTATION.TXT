@@ -1,0 +1,8 @@
+##  IT IS GYM MANAGEMENT SYSTEM  ##
+-   Developed using laravel framework (MVC) Model
+-   It is designed by Dinesh Chaudhary From SPC College Dhangadhi College 
+-   The laravel Version 12.
+
+-   The database are in ****************  gym_management.sql  ****************
+-   The Demo video is ********************* gym management system Demo.mp4  *****************
+-   The Project Report *******************  Project Report.pdf File *****************
